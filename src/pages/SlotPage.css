@@ -1,0 +1,211 @@
+/* =========================================================
+   PAGE WRAPPER
+   ========================================================= */
+.slotpage-container {
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #2b1a1a;
+}
+
+.slotpage-inner {
+  width: 100%;
+}
+
+/* =========================================================
+   BACK BUTTON
+   ========================================================= */
+.btn-back {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #4e4e4e;
+  background: #93f52b;
+  padding: 6px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-back:hover {
+  background: #f5ea14;
+  color: black
+}
+
+/* =========================================================
+   TITLE (Time)
+   ========================================================= */
+.slot-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #f5d39a;
+  margin-bottom: 26px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+/* =========================================================
+   PERFORMER BLOCK
+   ========================================================= */
+.performer-block {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 26px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Solo / Group inside card top-right */
+.solo-tag {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: #cbf912;
+  color: #373737;
+  padding: 16px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+}
+
+/* Left Image */
+.performer-left img {
+  width: 360px;
+  height: 520px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Right content */
+.performer-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+/* Prefix small text */
+.prefix-small {
+  font-size: 0.9rem;
+  color: #8a6f6f;
+  margin-bottom: 4px;
+}
+
+/* Performer Name */
+.name {
+  font-size: 2rem;
+  font-weight: 900;
+  margin: 10px 0;
+  color: #02725a;
+  letter-spacing: 0.5px;
+}
+
+/* Award line below name */
+.award-line {
+  font-size: 1.05rem;
+  color: #a66a2e;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+/* Guru line */
+.guru {
+  font-size: 1.2rem;
+  color: #be2b2b;
+  margin-top: 6px;
+}
+
+/* Academy */
+.academy {
+  font-size: 1rem;
+  color: #171616;
+  margin-top: 4px;
+}
+
+/* Bio Description */
+.bio {
+  margin-top: 16px;
+  line-height: 1.6;
+  font-size: 1.05rem;
+  color: #3e3232;
+  padding: 0 8px;
+}
+
+/* Gallery Section */
+.gallery {
+  margin-top: 24px;
+}
+
+.gallery h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #7c4e4e;
+  text-align: center;
+}
+
+.gallery-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.gallery-row img {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* =========================================================
+   📱 MOBILE RESPONSIVE
+   ========================================================= */
+@media (max-width: 768px) {
+
+  .slot-title {
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+  }
+
+  .performer-block {
+    flex-direction: column;
+    padding: 16px;
+    gap: 14px;
+  }
+
+  /* Move solo-tag slightly */
+  .solo-tag {
+    top: 12px;
+    right: 12px;
+    font-size: 0.85rem;
+  }
+
+  .performer-left img {
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+  }
+
+  .name {
+    font-size: 1.6rem;
+  }
+
+  .bio {
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .gallery-row img {
+    width: 46%;
+    height: 130px;
+  }
+
+  .btn-back {
+    margin-bottom: 14px;
+  }
+}

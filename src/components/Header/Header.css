@@ -1,0 +1,150 @@
+/* =========================================================
+   GLOBAL PAGE + HEADER BASE
+   ========================================================= */
+body {
+  background: #090502;
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app-header {
+  background: #090502;
+  color: #f5d39a;
+  padding: 18px 0 10px;
+  text-align: center;
+}
+
+/* =========================================================
+   LOGO CENTER BLOCK
+   ========================================================= */
+.header-logo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.header-logo {
+  width: 260px;
+  height: auto;
+}
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+.header-title {
+  margin: 8px 0 0;
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #9dfb2b;
+}
+
+/* =========================================================
+   DESKTOP NAVIGATION
+   ========================================================= */
+.header-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 14px;
+  gap: 28px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-links a {
+  color: #eff83b;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #ffd68f;
+}
+
+/* =========================================================
+   LANGUAGE BUTTON
+   ========================================================= */
+.lang-btn {
+  background: 
+  #f7fd4f;
+  color: #201f1e;
+  padding: 7px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.2s ease-in-out;
+}
+
+.lang-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 12px rgba(209, 164, 90, 0.6);
+}
+
+/* =========================================================
+   MOBILE MENU BUTTON (Hamburger)
+   ========================================================= */
+.menu-toggle {
+  display: none;
+  background: none;
+  font-size: 1.8rem;
+  color: #f3c97a;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* =========================================================
+   MOBILE MENU - HIDDEN BY DEFAULT (BUT NOT ALWAYS!)
+   ========================================================= */
+.mobile-menu {
+  display: none;        /* shown only when active */
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+  background: #120a06;
+  border-top: 1px solid #3b2a1d;
+}
+
+.mobile-menu a,
+.mobile-menu button {
+  color: #f5d39a;
+  text-align: center;
+}
+
+/* =========================================================
+   MOBILE RESPONSIVE (ACTUAL FIX)
+   ========================================================= */
+@media (max-width: 768px) {
+
+  /* HIDE DESKTOP NAV ONLY IN MOBILE */
+  .header-inner {
+    display: none;
+  }
+
+  /* SHOW BURGER MENU */
+  .menu-toggle {
+    display: block;
+    margin: 12px auto 0;
+  }
+
+  /* When React renders mobile-menu, DO NOT HIDE IT */
+  .mobile-menu {
+    display: flex !important;   /* KEY FIX */
+  }
+
+  .header-title {
+    font-size: 1.4rem;
+  }
+
+  .header-logo {
+    width: 200px;
+  }
+}
