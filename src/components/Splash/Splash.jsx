@@ -6,13 +6,14 @@ export default function Splash({ onLanguageSelected }) {
   const ctx = useT();
   if (!ctx) return null;
 
-  const { setLang, t } = ctx;
+  const { setLang } = ctx;
 
   const choose = (lang) => {
-    try { localStorage.setItem("lang", lang); } catch {}
-    setLang(lang);
-    setTimeout(() => onLanguageSelected(), 30000);
-  };
+  localStorage.setItem("lang", lang);
+  setLang(lang);
+  onLanguageSelected(); // Trigger fade-out
+};
+
 
   return (
     <div className="splash-screen">
@@ -29,8 +30,12 @@ export default function Splash({ onLanguageSelected }) {
         </div>
 
         <div className="splash-actions">
-          <button className="btn btn-lang" onClick={() => choose("ta")}>தமிழ்</button>
-          <button className="btn btn-lang" onClick={() => choose("en")}>English</button>
+          <button className="btn-lang" onClick={() => choose("ta")}>
+            தமிழ்
+          </button>
+          <button className="btn-lang" onClick={() => choose("en")}>
+            English
+          </button>
         </div>
       </div>
     </div>

@@ -1,37 +1,38 @@
 export const schedule2026 = [
 
   // 09:30 AM – 10:00 AM — Abinaya
-  {
-    time: {
-      ta: "காலை 09:30 – 10:00",
-      en: "09:30 AM – 10:00 AM"
-    },
-    timeId: "09-30-10-00",
-    note: "SOLO",
-    performers: [
-      {
-        prefix: { ta: "குமரி", en: "Kumari" },
-        award: { ta: "நடனக் கலைமணி", en: "Nadana Kalai Mani" },
-        name: { ta: "அபிநயா மணிவண்ணன்", en: "Abinaya Manivannan" },
+ {
+  timeId: "09-30-10-00",
+  note: "SOLO",
+  performers: [
+    {
+      prefix: { ta: "குமரி", en: "Kumari" },
+      award: { ta: "நடனக் கலைமணி", en: "Nadana Kalai Mani" },
+      name: { ta: "அபிநயா மணிவண்ணன்", en: "Abinaya Manivannan" },
 
-        guru: {
-          ta: "ஆசிரியை மதிப்புறு. சாய்கிருபா பிரசன்னா",
-          en: "Guru: Smt. Saikripa Prasanna"
-        },
-        academy: { ta: "சென்னை", en: "Chennai" },
-        image: "/performers/abinaya.jpg",
-        bio: {
-          ta: "மதிப்புறு. சாய்கிருபா பிரசன்னாவின் சீடர்.  அபிநயத்தில் சிறந்த நுட்பம் கொண்டவர்.",
-          en: "Disciple of Smt. Saikripa Prasanna. Known for expressive Abhinaya."
-        }
+      guru: {
+        ta: "ஆசிரியை மதிப்புறு. சாய்கிருபா பிரசன்னா",
+        en: "Smt. Saikripa Prasanna"
+      },
+
+      // ⭐ NEW → Add guru image for SOLO performers
+      guruImage: "/performers/guru-saikripa.png",
+
+      academy: { ta: "சென்னை", en: "Chennai" },
+      image: "/performers/abinaya.jpg",
+
+      bio: {
+        ta: "மதிப்புறு. சாய்கிருபா பிரசன்னாவின் சீடர்…",
+        en: "Disciple of Smt. Saikripa Prasanna…"
       }
-    ]
-  },
+    }
+  ]
+},
 
   // 10:00 AM – 11:00 AM — Kavya
   {
     time: {
-      ta: "காலை 10:00 – காலை 11:00",
+      ta: "காலை 10:00  –  11:00",
       en: "10:00 AM – 11:00 AM"
     },
     timeId: "10-00-11-00",
@@ -40,7 +41,7 @@ export const schedule2026 = [
       {
         prefix: { ta: "குமரி", en: "Kumari" },
         award: { ta: "பாரத மயூரி", en: "Bharatha Mayuri" },
-        name: { ta: "கே.ஏ.என். கவ்யா", en: "A.N. Kavya" },
+        name: { ta: "கே.ஏ.என்.கவ்யா", en: "A.N.Kavya" },
 
         guru: {
           ta: "கலைமாமணி ஜே. சூர்யநாராயண மூர்த்தி",
@@ -84,41 +85,105 @@ export const schedule2026 = [
     ]
   },
 
-  // 12:00 PM – 01:00 PM — Ishwarya Group
   {
-    time: {
-      ta: "மதியம் 12:00 – மதியம் 01:00",
-      en: "12:00 PM – 01:00 PM"
-    },
-    timeId: "12-00-13-00",
-    note: "GROUP",
-    performers: [
-      {
-        prefix: { ta: "டாக்டர்", en: "Dr." },
-        award: { ta: "கலைமணி சுடர்", en: "Kalaimani Chudar" },
-        name: { ta: "இஷ்வர்யா கவுரிசங்கர் & குழு", en: "Ishwarya Gowrishankar & Team" },
-
-        academy: {
-          ta: "சதிர்க்ஷேத்ர நாட்டியாலயா, சென்னை",
-          en: "Sadirkshetra Natyalaya, Chennai"
-        },
-        image: "/performers/ishwarya.jpg",
-        groupImages: [
-          "/performers/group-ramya-1.jpg",
-          "/performers/group-ramya-2.jpg"
-        ],
-        bio: {
-          ta: "சிறப்பான குழு ஒருங்கிணைப்பு மற்றும் பாரம்பரிய வடிவமைப்பில் சிறந்து விளங்கும் அணி.",
-          en: "Remarkable team known for precision and classical repertoire."
-        }
-      }
-    ]
+  time: {
+    ta: "மதியம் 12:00 –  01:00",
+    en: "12:00 PM – 01:00 PM"
   },
+  timeId: "12-00-13-00",
+  note: "GROUP",
+  performers: [
+    {
+      prefix: { ta: "டாக்டர்", en: "Dr." },
+      award: { ta: "கலைமணி சுடர்", en: "Kalaimani Chudar" },
+      name: { ta: "ஐஸ்வர்யா கௌரிசங்கர் & குழு", en: "Ishwarya Gowrishankar & Team" },
 
+      academy: {
+        ta: "சதிர்க்ஷேத்ர நாட்டியாலயா, சென்னை",
+        en: "Sadirkshetra Natyalaya, Chennai"
+      },
+
+      image: "/performers/1.jpg",
+
+      // ⭐ UPDATED → groupMembers with name + image
+      groupMembers: [
+        {
+          image: "/performers/group-ish-1.jpg",
+          name: { ta: "உறுப்பினர் 1", en: "Member 1" }
+        },
+        {
+          image: "/performers/group-ish-2.jpg",
+          name: { ta: "உறுப்பினர் 2", en: "Member 2" }
+        },
+        {
+          image: "/performers/group-ish-3.jpg",
+          name: { ta: "உறுப்பினர் 3", en: "Member 3" }
+        },
+        {
+          image: "/performers/group-ish-4.jpg",
+          name: { ta: "உறுப்பினர் 4", en: "Member 4" }
+        },
+        {
+          image: "/performers/group-ish-5.jpg",
+          name: { ta: "உறுப்பினர் 5", en: "Member 5" }
+        },
+        {
+          image: "/performers/group-ish-6.jpg",
+          name: { ta: "உறுப்பினர் 6", en: "Member 6" }
+        },
+        {
+          image: "/performers/group-ish-7.jpg",
+          name: { ta: "உறுப்பினர் 7", en: "Member 7" }
+        },
+        {
+          image: "/performers/group-ish-8.jpg",
+          name: { ta: "உறுப்பினர் 8", en: "Member 8" }
+        },
+        {
+          image: "/performers/group-ish-9.jpg",
+          name: { ta: "உறுப்பினர் 9", en: "Member 9" }
+        },
+        {
+          image: "/performers/group-ish-10.jpg",
+          name: { ta: "உறுப்பினர் 10", en: "Member 10" }
+        },
+        {
+          image: "/performers/group-ish-11.jpg",
+          name: { ta: "உறுப்பினர் 11", en: "Member 11" }
+        },
+        {
+          image: "/performers/group-ish-12.jpg",
+          name: { ta: "உறுப்பினர் 12", en: "Member 12" }
+        },
+        {
+          image: "/performers/group-ish-13.jpg",
+          name: { ta: "உறுப்பினர் 13", en: "Member 13" }
+        },
+        {
+          image: "/performers/group-ish-14.jpg",
+          name: { ta: "உறுப்பினர் 14", en: "Member 14" }
+        },
+        {
+          image: "/performers/group-ish-15.jpg",
+          name: { ta: "உறுப்பினர் 15", en: "Member 15" }
+        },
+        {
+          image: "/performers/group-ish-16.jpg",
+          name: { ta: "உறுப்பினர் 16", en: "Member 16" }
+        }
+      ],
+
+      bio: {
+        ta: "சிறப்பான குழு ஒருங்கிணைப்பு மற்றும் பாரம்பரிய வடிவமைப்பில் சிறந்து விளங்கும் அணி.",
+        en: "Remarkable team known for precision and classical repertoire."
+      }
+    }
+  ]
+},
   // 01:00 PM – 02:00 PM — Smitha
   {
     time: {
-      ta: "மதியம் 01:00 – மதியம் 02:00",
+      ta: "மதியம் 01:00 – 02:00",
       en: "01:00 PM – 02:00 PM"
     },
     timeId: "13-00-14-00",
@@ -134,6 +199,75 @@ export const schedule2026 = [
           en: "Shivalaya Natyasetra, Chennai"
         },
         image: "/performers/smitha.jpg",
+      
+          // ⭐ UPDATED → groupMembers with name + image
+      groupMembers: [
+        {
+          image: "/performers/group-ish-1.jpg",
+          name: { ta: "உறுப்பினர் 1", en: "Member 1" }
+        },
+        {
+          image: "/performers/group-ish-2.jpg",
+          name: { ta: "உறுப்பினர் 2", en: "Member 2" }
+        },
+        {
+          image: "/performers/group-ish-3.jpg",
+          name: { ta: "உறுப்பினர் 3", en: "Member 3" }
+        },
+        {
+          image: "/performers/group-ish-4.jpg",
+          name: { ta: "உறுப்பினர் 4", en: "Member 4" }
+        },
+        {
+          image: "/performers/group-ish-5.jpg",
+          name: { ta: "உறுப்பினர் 5", en: "Member 5" }
+        },
+        {
+          image: "/performers/group-ish-6.jpg",
+          name: { ta: "உறுப்பினர் 6", en: "Member 6" }
+        },
+        {
+          image: "/performers/group-ish-7.jpg",
+          name: { ta: "உறுப்பினர் 7", en: "Member 7" }
+        },
+        {
+          image: "/performers/group-ish-8.jpg",
+          name: { ta: "உறுப்பினர் 8", en: "Member 8" }
+        },
+        {
+          image: "/performers/group-ish-9.jpg",
+          name: { ta: "உறுப்பினர் 9", en: "Member 9" }
+        },
+        {
+          image: "/performers/group-ish-10.jpg",
+          name: { ta: "உறுப்பினர் 10", en: "Member 10" }
+        },
+        {
+          image: "/performers/group-ish-11.jpg",
+          name: { ta: "உறுப்பினர் 11", en: "Member 11" }
+        },
+        {
+          image: "/performers/group-ish-12.jpg",
+          name: { ta: "உறுப்பினர் 12", en: "Member 12" }
+        },
+        {
+          image: "/performers/group-ish-13.jpg",
+          name: { ta: "உறுப்பினர் 13", en: "Member 13" }
+        },
+        {
+          image: "/performers/group-ish-14.jpg",
+          name: { ta: "உறுப்பினர் 14", en: "Member 14" }
+        },
+        {
+          image: "/performers/group-ish-15.jpg",
+          name: { ta: "உறுப்பினர் 15", en: "Member 15" }
+        },
+        {
+          image: "/performers/group-ish-16.jpg",
+          name: { ta: "உறுப்பினர் 16", en: "Member 16" }
+        }
+      ],
+
         bio: { ta: "", en: "" }
       }
     ]
@@ -142,7 +276,7 @@ export const schedule2026 = [
   // 02:00 PM – 03:00 PM — Swetha
   {
     time: {
-      ta: "மதியம் 02:00 – மதியம் 03:00",
+      ta: "மதியம் 02:00 – 03:00",
       en: "02:00 PM – 03:00 PM"
     },
     timeId: "14-00-15-00",
@@ -158,6 +292,75 @@ export const schedule2026 = [
           en: "Bhuvalaya Academy of Dance, Chennai"
         },
         image: "/performers/swetha.jpg",
+
+          // ⭐ UPDATED → groupMembers with name + image
+      groupMembers: [
+        {
+          image: "/performers/group-ish-1.jpg",
+          name: { ta: "உறுப்பினர் 1", en: "Member 1" }
+        },
+        {
+          image: "/performers/group-ish-2.jpg",
+          name: { ta: "உறுப்பினர் 2", en: "Member 2" }
+        },
+        {
+          image: "/performers/group-ish-3.jpg",
+          name: { ta: "உறுப்பினர் 3", en: "Member 3" }
+        },
+        {
+          image: "/performers/group-ish-4.jpg",
+          name: { ta: "உறுப்பினர் 4", en: "Member 4" }
+        },
+        {
+          image: "/performers/group-ish-5.jpg",
+          name: { ta: "உறுப்பினர் 5", en: "Member 5" }
+        },
+        {
+          image: "/performers/group-ish-6.jpg",
+          name: { ta: "உறுப்பினர் 6", en: "Member 6" }
+        },
+        {
+          image: "/performers/group-ish-7.jpg",
+          name: { ta: "உறுப்பினர் 7", en: "Member 7" }
+        },
+        {
+          image: "/performers/group-ish-8.jpg",
+          name: { ta: "உறுப்பினர் 8", en: "Member 8" }
+        },
+        {
+          image: "/performers/group-ish-9.jpg",
+          name: { ta: "உறுப்பினர் 9", en: "Member 9" }
+        },
+        {
+          image: "/performers/group-ish-10.jpg",
+          name: { ta: "உறுப்பினர் 10", en: "Member 10" }
+        },
+        {
+          image: "/performers/group-ish-11.jpg",
+          name: { ta: "உறுப்பினர் 11", en: "Member 11" }
+        },
+        {
+          image: "/performers/group-ish-12.jpg",
+          name: { ta: "உறுப்பினர் 12", en: "Member 12" }
+        },
+        {
+          image: "/performers/group-ish-13.jpg",
+          name: { ta: "உறுப்பினர் 13", en: "Member 13" }
+        },
+        {
+          image: "/performers/group-ish-14.jpg",
+          name: { ta: "உறுப்பினர் 14", en: "Member 14" }
+        },
+        {
+          image: "/performers/group-ish-15.jpg",
+          name: { ta: "உறுப்பினர் 15", en: "Member 15" }
+        },
+        {
+          image: "/performers/group-ish-16.jpg",
+          name: { ta: "உறுப்பினர் 16", en: "Member 16" }
+        }
+      ],
+
         bio: { ta: "", en: "" }
       }
     ]
@@ -182,10 +385,75 @@ export const schedule2026 = [
           en: "RM Academy of Dance & Music, Chennai"
         },
         image: "/performers/ramya.jpg",
-        groupImages: [
-          "/performers/ramya-1.jpg",
-          "/performers/ramya-2.jpg"
-        ],
+
+        // ⭐ UPDATED → groupMembers with name + image
+      groupMembers: [
+        {
+          image: "/performers/group-ish-1.jpg",
+          name: { ta: "உறுப்பினர் 1", en: "Member 1" }
+        },
+        {
+          image: "/performers/group-ish-2.jpg",
+          name: { ta: "உறுப்பினர் 2", en: "Member 2" }
+        },
+        {
+          image: "/performers/group-ish-3.jpg",
+          name: { ta: "உறுப்பினர் 3", en: "Member 3" }
+        },
+        {
+          image: "/performers/group-ish-4.jpg",
+          name: { ta: "உறுப்பினர் 4", en: "Member 4" }
+        },
+        {
+          image: "/performers/group-ish-5.jpg",
+          name: { ta: "உறுப்பினர் 5", en: "Member 5" }
+        },
+        {
+          image: "/performers/group-ish-6.jpg",
+          name: { ta: "உறுப்பினர் 6", en: "Member 6" }
+        },
+        {
+          image: "/performers/group-ish-7.jpg",
+          name: { ta: "உறுப்பினர் 7", en: "Member 7" }
+        },
+        {
+          image: "/performers/group-ish-8.jpg",
+          name: { ta: "உறுப்பினர் 8", en: "Member 8" }
+        },
+        {
+          image: "/performers/group-ish-9.jpg",
+          name: { ta: "உறுப்பினர் 9", en: "Member 9" }
+        },
+        {
+          image: "/performers/group-ish-10.jpg",
+          name: { ta: "உறுப்பினர் 10", en: "Member 10" }
+        },
+        {
+          image: "/performers/group-ish-11.jpg",
+          name: { ta: "உறுப்பினர் 11", en: "Member 11" }
+        },
+        {
+          image: "/performers/group-ish-12.jpg",
+          name: { ta: "உறுப்பினர் 12", en: "Member 12" }
+        },
+        {
+          image: "/performers/group-ish-13.jpg",
+          name: { ta: "உறுப்பினர் 13", en: "Member 13" }
+        },
+        {
+          image: "/performers/group-ish-14.jpg",
+          name: { ta: "உறுப்பினர் 14", en: "Member 14" }
+        },
+        {
+          image: "/performers/group-ish-15.jpg",
+          name: { ta: "உறுப்பினர் 15", en: "Member 15" }
+        },
+        {
+          image: "/performers/group-ish-16.jpg",
+          name: { ta: "உறுப்பினர் 16", en: "Member 16" }
+        }
+      ],
+
         bio: {
           ta: "பல்வேறு மாணவர்கள் இணைந்து ஆற்றும் ஒத்திசைவு மிக்க அணி.",
           en: "Large vibrant team with synchronised formations."
@@ -197,7 +465,7 @@ export const schedule2026 = [
   // 04:00 PM – 05:00 PM — Lavanya
   {
     time: {
-      ta: "மாலை 04:00 – மாலை 05:00",
+      ta: "மாலை 04:00 – 05:00",
       en: "04:00 PM – 05:00 PM"
     },
     timeId: "16-00-17-00",
@@ -213,6 +481,76 @@ export const schedule2026 = [
           en: "Sri Esakki Natyalaya"
         },
         image: "/performers/lavanya.jpg",
+
+        // ⭐ UPDATED → groupMembers with name + image
+      groupMembers: [
+        {
+          image: "/performers/group-ish-1.jpg",
+          name: { ta: "உறுப்பினர் 1", en: "Member 1" }
+        },
+        {
+          image: "/performers/group-ish-2.jpg",
+          name: { ta: "உறுப்பினர் 2", en: "Member 2" }
+        },
+        {
+          image: "/performers/group-ish-3.jpg",
+          name: { ta: "உறுப்பினர் 3", en: "Member 3" }
+        },
+        {
+          image: "/performers/group-ish-4.jpg",
+          name: { ta: "உறுப்பினர் 4", en: "Member 4" }
+        },
+        {
+          image: "/performers/group-ish-5.jpg",
+          name: { ta: "உறுப்பினர் 5", en: "Member 5" }
+        },
+        {
+          image: "/performers/group-ish-6.jpg",
+          name: { ta: "உறுப்பினர் 6", en: "Member 6" }
+        },
+        {
+          image: "/performers/group-ish-7.jpg",
+          name: { ta: "உறுப்பினர் 7", en: "Member 7" }
+        },
+        {
+          image: "/performers/group-ish-8.jpg",
+          name: { ta: "உறுப்பினர் 8", en: "Member 8" }
+        },
+        {
+          image: "/performers/group-ish-9.jpg",
+          name: { ta: "உறுப்பினர் 9", en: "Member 9" }
+        },
+        {
+          image: "/performers/group-ish-10.jpg",
+          name: { ta: "உறுப்பினர் 10", en: "Member 10" }
+        },
+        {
+          image: "/performers/group-ish-11.jpg",
+          name: { ta: "உறுப்பினர் 11", en: "Member 11" }
+        },
+        {
+          image: "/performers/group-ish-12.jpg",
+          name: { ta: "உறுப்பினர் 12", en: "Member 12" }
+        },
+        {
+          image: "/performers/group-ish-13.jpg",
+          name: { ta: "உறுப்பினர் 13", en: "Member 13" }
+        },
+        {
+          image: "/performers/group-ish-14.jpg",
+          name: { ta: "உறுப்பினர் 14", en: "Member 14" }
+        },
+        {
+          image: "/performers/group-ish-15.jpg",
+          name: { ta: "உறுப்பினர் 15", en: "Member 15" }
+        },
+        {
+          image: "/performers/group-ish-16.jpg",
+          name: { ta: "உறுப்பினர் 16", en: "Member 16" }
+        }
+      ],
+
+
         bio: { ta: "", en: "" }
       }
     ]
@@ -221,7 +559,7 @@ export const schedule2026 = [
   // 05:00 PM – 06:00 PM — Mariappan
   {
     time: {
-      ta: "மாலை 05:00 – மாலை 06:00",
+      ta: "மாலை 05:00 – 06:00",
       en: "05:00 PM – 06:00 PM"
     },
     timeId: "17-00-18-00",
@@ -237,6 +575,76 @@ export const schedule2026 = [
           en: "Shree Neela Niruthiyalaya, Pondicherry"
         },
         image: "/performers/mariappan.jpg",
+
+        
+        // ⭐ UPDATED → groupMembers with name + image
+      groupMembers: [
+        {
+          image: "/performers/group-ish-1.jpg",
+          name: { ta: "உறுப்பினர் 1", en: "Member 1" }
+        },
+        {
+          image: "/performers/group-ish-2.jpg",
+          name: { ta: "உறுப்பினர் 2", en: "Member 2" }
+        },
+        {
+          image: "/performers/group-ish-3.jpg",
+          name: { ta: "உறுப்பினர் 3", en: "Member 3" }
+        },
+        {
+          image: "/performers/group-ish-4.jpg",
+          name: { ta: "உறுப்பினர் 4", en: "Member 4" }
+        },
+        {
+          image: "/performers/group-ish-5.jpg",
+          name: { ta: "உறுப்பினர் 5", en: "Member 5" }
+        },
+        {
+          image: "/performers/group-ish-6.jpg",
+          name: { ta: "உறுப்பினர் 6", en: "Member 6" }
+        },
+        {
+          image: "/performers/group-ish-7.jpg",
+          name: { ta: "உறுப்பினர் 7", en: "Member 7" }
+        },
+        {
+          image: "/performers/group-ish-8.jpg",
+          name: { ta: "உறுப்பினர் 8", en: "Member 8" }
+        },
+        {
+          image: "/performers/group-ish-9.jpg",
+          name: { ta: "உறுப்பினர் 9", en: "Member 9" }
+        },
+        {
+          image: "/performers/group-ish-10.jpg",
+          name: { ta: "உறுப்பினர் 10", en: "Member 10" }
+        },
+        {
+          image: "/performers/group-ish-11.jpg",
+          name: { ta: "உறுப்பினர் 11", en: "Member 11" }
+        },
+        {
+          image: "/performers/group-ish-12.jpg",
+          name: { ta: "உறுப்பினர் 12", en: "Member 12" }
+        },
+        {
+          image: "/performers/group-ish-13.jpg",
+          name: { ta: "உறுப்பினர் 13", en: "Member 13" }
+        },
+        {
+          image: "/performers/group-ish-14.jpg",
+          name: { ta: "உறுப்பினர் 14", en: "Member 14" }
+        },
+        {
+          image: "/performers/group-ish-15.jpg",
+          name: { ta: "உறுப்பினர் 15", en: "Member 15" }
+        },
+        {
+          image: "/performers/group-ish-16.jpg",
+          name: { ta: "உறுப்பினர் 16", en: "Member 16" }
+        }
+      ],
+
         bio: { ta: "", en: "" }
       }
     ]
@@ -245,7 +653,7 @@ export const schedule2026 = [
   // 06:00 PM – 07:00 PM — Narendra
   {
     time: {
-      ta: "மாலை 06:00 – மாலை 07:00",
+      ta: "மாலை 06:00 – 07:00",
       en: "06:00 PM – 07:00 PM"
     },
     timeId: "18-00-19-00",
@@ -261,6 +669,76 @@ export const schedule2026 = [
           en: "Anusham Dance School, Chennai"
         },
         image: "/performers/narendra.jpg",
+        
+        // ⭐ UPDATED → groupMembers with name + image
+      groupMembers: [
+        {
+          image: "/performers/group-ish-1.jpg",
+          name: { ta: "உறுப்பினர் 1", en: "Member 1" }
+        },
+        {
+          image: "/performers/group-ish-2.jpg",
+          name: { ta: "உறுப்பினர் 2", en: "Member 2" }
+        },
+        {
+          image: "/performers/group-ish-3.jpg",
+          name: { ta: "உறுப்பினர் 3", en: "Member 3" }
+        },
+        {
+          image: "/performers/group-ish-4.jpg",
+          name: { ta: "உறுப்பினர் 4", en: "Member 4" }
+        },
+        {
+          image: "/performers/group-ish-5.jpg",
+          name: { ta: "உறுப்பினர் 5", en: "Member 5" }
+        },
+        {
+          image: "/performers/group-ish-6.jpg",
+          name: { ta: "உறுப்பினர் 6", en: "Member 6" }
+        },
+        {
+          image: "/performers/group-ish-7.jpg",
+          name: { ta: "உறுப்பினர் 7", en: "Member 7" }
+        },
+        {
+          image: "/performers/group-ish-8.jpg",
+          name: { ta: "உறுப்பினர் 8", en: "Member 8" }
+        },
+        {
+          image: "/performers/group-ish-9.jpg",
+          name: { ta: "உறுப்பினர் 9", en: "Member 9" }
+        },
+        {
+          image: "/performers/group-ish-10.jpg",
+          name: { ta: "உறுப்பினர் 10", en: "Member 10" }
+        },
+        {
+          image: "/performers/group-ish-11.jpg",
+          name: { ta: "உறுப்பினர் 11", en: "Member 11" }
+        },
+        {
+          image: "/performers/group-ish-12.jpg",
+          name: { ta: "உறுப்பினர் 12", en: "Member 12" }
+        },
+        {
+          image: "/performers/group-ish-13.jpg",
+          name: { ta: "உறுப்பினர் 13", en: "Member 13" }
+        },
+        {
+          image: "/performers/group-ish-14.jpg",
+          name: { ta: "உறுப்பினர் 14", en: "Member 14" }
+        },
+        {
+          image: "/performers/group-ish-15.jpg",
+          name: { ta: "உறுப்பினர் 15", en: "Member 15" }
+        },
+        {
+          image: "/performers/group-ish-16.jpg",
+          name: { ta: "உறுப்பினர் 16", en: "Member 16" }
+        }
+      ],
+
+
         bio: { ta: "", en: "" }
       }
     ]
@@ -269,7 +747,7 @@ export const schedule2026 = [
   // 07:00 PM – 08:00 PM — Prathima
   {
     time: {
-      ta: "மாலை 07:00 – மாலை 08:00",
+      ta: "மாலை 07:00 –  08:00",
       en: "07:00 PM – 08:00 PM"
     },
     timeId: "19-00-20-00",
@@ -285,6 +763,76 @@ export const schedule2026 = [
           en: "Sri Raghava Nrithyakshetra"
         },
         image: "/performers/prathima.jpg",
+
+        
+        // ⭐ UPDATED → groupMembers with name + image
+      groupMembers: [
+        {
+          image: "/performers/group-ish-1.jpg",
+          name: { ta: "உறுப்பினர் 1", en: "Member 1" }
+        },
+        {
+          image: "/performers/group-ish-2.jpg",
+          name: { ta: "உறுப்பினர் 2", en: "Member 2" }
+        },
+        {
+          image: "/performers/group-ish-3.jpg",
+          name: { ta: "உறுப்பினர் 3", en: "Member 3" }
+        },
+        {
+          image: "/performers/group-ish-4.jpg",
+          name: { ta: "உறுப்பினர் 4", en: "Member 4" }
+        },
+        {
+          image: "/performers/group-ish-5.jpg",
+          name: { ta: "உறுப்பினர் 5", en: "Member 5" }
+        },
+        {
+          image: "/performers/group-ish-6.jpg",
+          name: { ta: "உறுப்பினர் 6", en: "Member 6" }
+        },
+        {
+          image: "/performers/group-ish-7.jpg",
+          name: { ta: "உறுப்பினர் 7", en: "Member 7" }
+        },
+        {
+          image: "/performers/group-ish-8.jpg",
+          name: { ta: "உறுப்பினர் 8", en: "Member 8" }
+        },
+        {
+          image: "/performers/group-ish-9.jpg",
+          name: { ta: "உறுப்பினர் 9", en: "Member 9" }
+        },
+        {
+          image: "/performers/group-ish-10.jpg",
+          name: { ta: "உறுப்பினர் 10", en: "Member 10" }
+        },
+        {
+          image: "/performers/group-ish-11.jpg",
+          name: { ta: "உறுப்பினர் 11", en: "Member 11" }
+        },
+        {
+          image: "/performers/group-ish-12.jpg",
+          name: { ta: "உறுப்பினர் 12", en: "Member 12" }
+        },
+        {
+          image: "/performers/group-ish-13.jpg",
+          name: { ta: "உறுப்பினர் 13", en: "Member 13" }
+        },
+        {
+          image: "/performers/group-ish-14.jpg",
+          name: { ta: "உறுப்பினர் 14", en: "Member 14" }
+        },
+        {
+          image: "/performers/group-ish-15.jpg",
+          name: { ta: "உறுப்பினர் 15", en: "Member 15" }
+        },
+        {
+          image: "/performers/group-ish-16.jpg",
+          name: { ta: "உறுப்பினர் 16", en: "Member 16" }
+        }
+      ],
+
         bio: { ta: "", en: "" }
       }
     ]
@@ -293,7 +841,7 @@ export const schedule2026 = [
   // 08:00 PM – 09:00 PM — Harini
   {
     time: {
-      ta: "மாலை 08:00 – இரவு 09:00",
+      ta: "மாலை 08:00  –  இரவு 09:00",
       en: "08:00 PM – 09:00 PM"
     },
     timeId: "20-00-21-00",
@@ -309,6 +857,75 @@ export const schedule2026 = [
           en: "Nritya Marga School"
         },
         image: "/performers/harini.jpg",
+        
+        // ⭐ UPDATED → groupMembers with name + image
+      groupMembers: [
+        {
+          image: "/performers/group-ish-1.jpg",
+          name: { ta: "உறுப்பினர் 1", en: "Member 1" }
+        },
+        {
+          image: "/performers/group-ish-2.jpg",
+          name: { ta: "உறுப்பினர் 2", en: "Member 2" }
+        },
+        {
+          image: "/performers/group-ish-3.jpg",
+          name: { ta: "உறுப்பினர் 3", en: "Member 3" }
+        },
+        {
+          image: "/performers/group-ish-4.jpg",
+          name: { ta: "உறுப்பினர் 4", en: "Member 4" }
+        },
+        {
+          image: "/performers/group-ish-5.jpg",
+          name: { ta: "உறுப்பினர் 5", en: "Member 5" }
+        },
+        {
+          image: "/performers/group-ish-6.jpg",
+          name: { ta: "உறுப்பினர் 6", en: "Member 6" }
+        },
+        {
+          image: "/performers/group-ish-7.jpg",
+          name: { ta: "உறுப்பினர் 7", en: "Member 7" }
+        },
+        {
+          image: "/performers/group-ish-8.jpg",
+          name: { ta: "உறுப்பினர் 8", en: "Member 8" }
+        },
+        {
+          image: "/performers/group-ish-9.jpg",
+          name: { ta: "உறுப்பினர் 9", en: "Member 9" }
+        },
+        {
+          image: "/performers/group-ish-10.jpg",
+          name: { ta: "உறுப்பினர் 10", en: "Member 10" }
+        },
+        {
+          image: "/performers/group-ish-11.jpg",
+          name: { ta: "உறுப்பினர் 11", en: "Member 11" }
+        },
+        {
+          image: "/performers/group-ish-12.jpg",
+          name: { ta: "உறுப்பினர் 12", en: "Member 12" }
+        },
+        {
+          image: "/performers/group-ish-13.jpg",
+          name: { ta: "உறுப்பினர் 13", en: "Member 13" }
+        },
+        {
+          image: "/performers/group-ish-14.jpg",
+          name: { ta: "உறுப்பினர் 14", en: "Member 14" }
+        },
+        {
+          image: "/performers/group-ish-15.jpg",
+          name: { ta: "உறுப்பினர் 15", en: "Member 15" }
+        },
+        {
+          image: "/performers/group-ish-16.jpg",
+          name: { ta: "உறுப்பினர் 16", en: "Member 16" }
+        }
+      ],
+
         bio: { ta: "", en: "" }
       }
     ]

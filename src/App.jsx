@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from "react";
 import Splash from "./components/Splash/Splash";
 import AppRouter from "./router/AppRouter";
-import { useT } from "./i18n";
+import Background3D from "./components/Background3D";
+import "./styles/threebg.css";
 
 export default function App() {
   const [showSplash, setShowSplash] = useState(true);
@@ -9,18 +10,32 @@ export default function App() {
   useEffect(() => {
     const savedLang = localStorage.getItem("lang");
 
-    // If language not selected → show splash
-    if (!savedLang) {
-      setShowSplash(true);
-    } else {
-      // User already selected → go to home directly
+    if (savedLang) {
       setShowSplash(false);
     }
   }, []);
 
+  const handleLanguageSelected = () => {
+    const el = document.querySelector(".splash-screen");
+
+    if (el) {
+      el.classList.add("fade-out");
+    }
+
+    // Remove splash AFTER fade-out completes
+    setTimeout(() => {
+      setShowSplash(false);
+    }, 800); // 0.8s match CSS
+  };
+
   if (showSplash) {
-    return <Splash onLanguageSelected={() => setShowSplash(false)} />;
+    return <Splash onLanguageSelected={handleLanguageSelected} />;
   }
 
-  return <AppRouter />;
+  return (
+    <>
+      <Background3D />   {/* Load only AFTER splash */}
+      <AppRouter />
+    </>
+  );
 }

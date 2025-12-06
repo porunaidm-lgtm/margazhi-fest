@@ -1,9 +1,9 @@
 /* =========================================================
    PAGE WRAPPER
-   ========================================================= */
+========================================================= */
 .slotpage-container {
   padding: 20px;
-  max-width: 1100px;
+  max-width: 1500px;
   margin: 0 auto;
   color: #2b1a1a;
 }
@@ -14,7 +14,7 @@
 
 /* =========================================================
    BACK BUTTON
-   ========================================================= */
+========================================================= */
 .btn-back {
   display: inline-block;
   margin-bottom: 18px;
@@ -26,15 +26,14 @@
   font-weight: 600;
   transition: 0.2s ease;
 }
-
 .btn-back:hover {
   background: #f5ea14;
-  color: black
+  color: black;
 }
 
 /* =========================================================
-   TITLE (Time)
-   ========================================================= */
+   TITLE
+========================================================= */
 .slot-title {
   text-align: center;
   font-size: 2rem;
@@ -46,166 +45,212 @@
 
 /* =========================================================
    PERFORMER BLOCK
-   ========================================================= */
+========================================================= */
 .performer-block {
   position: relative;
   display: flex;
-  gap: 20px;
+  gap: 24px;
   background: #ffffff;
-  padding: 18px;
-  border-radius: 14px;
-  margin-bottom: 26px;
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  padding: 22px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
 }
 
-/* Solo / Group inside card top-right */
+/* Tag */
 .solo-tag {
   position: absolute;
   top: -4px;
   right: -4px;
   background: #cbf912;
   color: #373737;
-  padding: 16px 16px;
+  padding: 14px 16px;
   border-radius: 8px;
   font-weight: 700;
   font-size: 0.95rem;
   box-shadow: 0 2px 6px rgba(0,0,0,0.18);
 }
 
-/* Left Image */
+/* =========================================================
+   LEFT IMAGE
+========================================================= */
+.performer-left {
+  width: 360px;
+  display: flex;
+  justify-content: center;
+}
+
 .performer-left img {
   width: 360px;
   height: 520px;
   object-fit: cover;
   border-radius: 12px;
+
+  /* Removed fixed — THIS WAS THE MAJOR BUG */
+  position: relative;
 }
 
-/* Right content */
+/* =========================================================
+   RIGHT SIDE CONTENT
+========================================================= */
 .performer-right {
   flex: 1;
   display: flex;
   flex-direction: column;
   text-align: center;
+  justify-content: flex-start;
 }
 
-/* Prefix small text */
+/* Prefix */
 .prefix-small {
-  font-size: 0.9rem;
+  font-size: 1.2rem;
+  font-weight: 700;
   color: #8a6f6f;
   margin-bottom: 4px;
 }
 
-/* Performer Name */
+/* Name */
 .name {
   font-size: 2rem;
   font-weight: 900;
   margin: 10px 0;
   color: #02725a;
-  letter-spacing: 0.5px;
 }
 
-/* Award line below name */
+/* Award */
 .award-line {
-  font-size: 1.05rem;
+  font-size: 1.4rem;
+  font-weight: 900;
   color: #a66a2e;
   font-style: italic;
   margin-bottom: 10px;
 }
 
-/* Guru line */
+/* Guru */
 .guru {
-  font-size: 1.2rem;
+  font-size: 1.15rem;
   color: #be2b2b;
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 /* Academy */
 .academy {
-  font-size: 1rem;
+  font-size: 1.25rem;
   color: #171616;
   margin-top: 4px;
 }
 
-/* Bio Description */
+/* Bio */
 .bio {
-  margin-top: 16px;
+  margin-top: 20px;
   line-height: 1.6;
-  font-size: 1.05rem;
+  font-size: 1.2rem;
   color: #3e3232;
-  padding: 0 8px;
+  padding: 0 12px;
 }
 
-/* Gallery Section */
+/* =========================================================
+   GROUP MEMBERS GRID
+========================================================= */
 .gallery {
-  margin-top: 24px;
+  margin-top: 30px;
 }
 
 .gallery h3 {
-  font-size: 1.3rem;
-  margin-bottom: 10px;
+  font-size: 1.4rem;
+  margin-bottom: 20px;
   color: #7c4e4e;
   text-align: center;
 }
 
 .gallery-row {
   display: flex;
-  gap: 12px;
   flex-wrap: wrap;
+  gap: 20px;
   justify-content: center;
 }
 
-.gallery-row img {
-  width: 140px;
-  height: 100px;
+.gallery-item {
+  text-align: center;
+  width: 240px;
+}
+
+.gallery-item img {
+  width: 240px;
+  height: 340px;
   object-fit: cover;
-  border-radius: 8px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.20);
+  transition: 0.2s ease;
+}
+
+.gallery-item img:hover {
+  transform: scale(1.04);
+}
+
+.member-name {
+  margin-top: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #4a3b3b;
 }
 
 /* =========================================================
-   📱 MOBILE RESPONSIVE
-   ========================================================= */
-@media (max-width: 768px) {
-
-  .slot-title {
-    font-size: 1.5rem;
-    margin-bottom: 18px;
-  }
+   MOBILE RESPONSIVE
+========================================================= */
+@media (max-width: 1080px) {
 
   .performer-block {
     flex-direction: column;
-    padding: 16px;
-    gap: 14px;
+    align-items: center;
+    text-align: center;
   }
 
-  /* Move solo-tag slightly */
-  .solo-tag {
-    top: 12px;
-    right: 12px;
-    font-size: 0.85rem;
+  .performer-left {
+    width: 100%;
   }
 
   .performer-left img {
     width: 100%;
+    max-width: 520px;
     height: auto;
-    max-height: 420px;
   }
 
-  .name {
-    font-size: 1.6rem;
+  .gallery-item {
+    width: 48%;
+  }
+}
+
+@media (max-width: 520px) {
+
+  .gallery-item {
+    width: 100%;
   }
 
-  .bio {
-    font-size: 0.95rem;
-    text-align: center;
+  .gallery-item img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
   }
+}
 
-  .gallery-row img {
-    width: 46%;
-    height: 130px;
-  }
+.guru-photo-wrapper {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  text-align: center;
+}
 
-  .btn-back {
-    margin-bottom: 14px;
-  }
+.guru-photo {
+  width: 320px;
+  height: 480px;
+  object-fit: cover;
+  
+}
+
+.guru-photo-label {
+  margin-top: 6px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #5a4040;
 }

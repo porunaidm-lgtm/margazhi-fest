@@ -1,5 +1,5 @@
 /* =========================================================
-   GLOBAL PAGE + HEADER BASE
+   PAGE BASE
    ========================================================= */
 body {
   background: #090502;
@@ -7,144 +7,158 @@ body {
   font-family: "Segoe UI", sans-serif;
 }
 
+/* =========================================================
+   HEADER BASE
+   ========================================================= */
 .app-header {
   background: #090502;
   color: #f5d39a;
-  padding: 18px 0 10px;
   text-align: center;
+  padding-bottom: 40px;
+  position: relative;
 }
 
 /* =========================================================
-   LOGO CENTER BLOCK
+   LOGO + TITLE (CENTER)
    ========================================================= */
 .header-logo-container {
   display: flex;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 12px;
 }
 
 .header-logo {
-  width: 260px;
-  height: auto;
+  width: 240px;
 }
 
-/* =========================================================
-   TITLE
-   ========================================================= */
 .header-title {
-  margin: 8px 0 0;
   font-size: 2.3rem;
   font-weight: 700;
-  color: #9dfb2b;
-}
-
-/* =========================================================
-   DESKTOP NAVIGATION
-   ========================================================= */
-.header-inner {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin-top: 14px;
-  gap: 28px;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 22px;
-}
-
-.nav-links a {
-  color: #eff83b;
-  text-decoration: none;
-  font-size: 1rem;
-  font-weight: 600;
-  transition: 0.2s ease;
-}
-
-.nav-links a:hover {
-  color: #ffd68f;
-}
-
-/* =========================================================
-   LANGUAGE BUTTON
-   ========================================================= */
-.lang-btn {
-  background: 
-  #f7fd4f;
-  color: #201f1e;
-  padding: 7px 16px;
-  border-radius: 8px;
-  border: none;
-  cursor: pointer;
-  font-weight: 700;
-  transition: 0.2s ease-in-out;
-}
-
-.lang-btn:hover {
-  transform: scale(1.08);
-  box-shadow: 0 0 12px rgba(209, 164, 90, 0.6);
-}
-
-/* =========================================================
-   MOBILE MENU BUTTON (Hamburger)
-   ========================================================= */
-.menu-toggle {
-  display: none;
-  background: none;
-  font-size: 1.8rem;
-  color: #f3c97a;
-  border: none;
-  cursor: pointer;
+  color: #dff83a;
   margin-top: 10px;
 }
 
 /* =========================================================
-   MOBILE MENU - HIDDEN BY DEFAULT (BUT NOT ALWAYS!)
+   ☰ TOGGLE BUTTON (ALL DEVICES)
    ========================================================= */
-.mobile-menu {
-  display: none;        /* shown only when active */
-  flex-direction: column;
-  gap: 16px;
-  padding: 16px;
-  background: #120a06;
-  border-top: 1px solid #3b2a1d;
+.menu-toggle {
+  position: absolute;
+  top: 70px;            /* FIX: same place always */
+  right: 30px;          /* FIX: original right alignment */
+  display: block;
+  font-size: 2.4rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #f5d39a;
+  transition: 0.25s ease;
 }
 
-.mobile-menu a,
-.mobile-menu button {
-  color: #f5d39a;
-  text-align: center;
+.menu-toggle:hover {
+  transform: scale(1.15);
 }
 
 /* =========================================================
-   MOBILE RESPONSIVE (ACTUAL FIX)
+   UNIVERSAL MENU (DESKTOP + MOBILE)
+   EXPANDS WHEN ☰ CLICKED
+   ========================================================= */
+.universal-menu {
+  position: absolute;
+  top: 120px;           /* appears right under toggle */
+  right: 30px;          /* aligned with toggle */
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding: 12px 0;
+  background: none;
+  z-index: 300;
+}
+
+/* ICON BLOCKS */
+.universal-menu .nav-icon-block {
+  position: relative;
+  cursor: pointer;
+  text-align: right;
+}
+
+.universal-menu .nav-icon {
+  font-size: 1.9rem;
+  color: #eaff52;
+  transition: 0.25s ease;
+}
+
+.universal-menu .nav-icon:hover {
+  transform: scale(1.15);
+}
+
+/* Floating text tooltip */
+.icon-float-label {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #1d120a;
+  color: #ffd98a;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  animation: fadeSlide 0.25s forwards;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(-50%) translateX(8px); }
+  to   { opacity: 1; transform: translateY(-50%) translateX(0); }
+}
+
+/* =========================================================
+   DROPDOWN PANEL FOR SLOT LIST
+   ========================================================= */
+.dropdown-panel {
+  position: absolute;
+  top: 35px;
+  right: 0;
+  width: 250px;
+  background: #000;
+  border-radius: 10px;
+  padding: 10px 0;
+  border: 1px solid #3b2a1d;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+.dropdown-item {
+  display: block;
+  padding: 10px 14px;
+  text-decoration: none;
+  color: #99f521;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.dropdown-item:hover {
+  background: #3b2a1d;
+}
+
+.small-name {
+  font-size: 0.85rem;
+  color: #d6b57a;
+}
+
+/* =========================================================
+   MOBILE ONLY (Still uses same toggle)
    ========================================================= */
 @media (max-width: 768px) {
 
-  /* HIDE DESKTOP NAV ONLY IN MOBILE */
-  .header-inner {
-    display: none;
-  }
-
-  /* SHOW BURGER MENU */
-  .menu-toggle {
-    display: block;
-    margin: 12px auto 0;
-  }
-
-  /* When React renders mobile-menu, DO NOT HIDE IT */
-  .mobile-menu {
-    display: flex !important;   /* KEY FIX */
+  .header-logo {
+    width: 200px;
   }
 
   .header-title {
-    font-size: 1.4rem;
+    font-size: 1.5rem;
   }
 
-  .header-logo {
-    width: 200px;
+  .dropdown-panel {
+    right: -10px; /* small offset */
   }
 }
